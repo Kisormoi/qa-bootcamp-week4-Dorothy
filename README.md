@@ -31,7 +31,7 @@ To run the Toolshop API tests on Tuesday, use `-Dtest=ToolshopApiTest`. Without 
 
 ## Java version
 
-JDK 17 or newer. JDK 21 is recommended. Check with `java -version`.
+JDK 25 or newer. Check with `java -version`.
 
 ## Can't install Java?
 
