@@ -1,4 +1,4 @@
-# QA Bootcamp, Week 4: Java starter
+# QA Bootcamp, Week 4: Dorothy
 
 A small Maven project for Monday and Tuesday of Week 4. You read it, change it and run it. You don't write a Java project from scratch.
 
