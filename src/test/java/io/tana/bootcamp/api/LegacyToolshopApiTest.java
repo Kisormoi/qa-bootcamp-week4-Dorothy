@@ -62,10 +62,14 @@ public class LegacyToolshopApiTest {
 
     @Test
     void categories() {
-       
-        given()
-            .when().get(BASE_URL + "/categories")
-            .then().statusCode(200);
+    given()
+        .when().get(BASE_URL + "/categories")
+        .then()
+        .statusCode(200)
+        .body("$", not(empty()))
+        .body("[0].id", notNullValue())
+        .body("[0].name", not(emptyString()))
+        .body("[0].slug", not(emptyString()));
     }
 
     // @Test
