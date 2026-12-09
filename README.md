@@ -1,4 +1,4 @@
-# QA Bootcamp, Week 4: Java starter
+# QA Bootcamp, Week 4: Dorothy
 
 A small Maven project for Monday and Tuesday of Week 4. You read it, change it and run it. You don't write a Java project from scratch.
 
@@ -31,7 +31,7 @@ To run the Toolshop API tests on Tuesday, use `-Dtest=ToolshopApiTest`. Without 
 
 ## Java version
 
-JDK 17 or newer. JDK 21 is recommended. Check with `java -version`.
+JDK 25 or newer. Check with `java -version`.
 
 ## Can't install Java?
 
